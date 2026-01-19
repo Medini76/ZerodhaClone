@@ -1,0 +1,53 @@
+import React from "react";
+
+function Hero() {
+  return (
+    <section className="container-fluid" id="supportHero">
+      <div className=" row p-5 " id="supportWrapper">
+        <div className="  col-2 p-3"></div>
+        <div className=" text-start col-5 p-3">
+          {" "}
+          <h5  className=" text-start"> Support Portal</h5>
+        </div>
+        <div className=" text-center  col-5 p-3">
+          {" "}
+          <a href="" style={{ color: "white", alignItems: "center" }}>
+            Track Tickets
+          </a>
+        </div>
+      </div>
+      <div className=" row p-5 m-3 ">
+        <div className="  col-2 p-3"></div>
+        <div className="  col-5 p-3">
+          <h1 className="fs-3" style={{ color: "white" }}>
+            Search for an answer or browse help topics to create a ticket
+          </h1>
+          <input
+            className="mb-3 mt-3"
+            placeholder="Eg: how do i activate F&O,why is my order getting rejected."
+          />
+          <br />
+          <a href="">Track Account Opening</a> &nbsp;&nbsp;&nbsp;
+          <a href="">Track segment activtion</a>&nbsp;&nbsp;&nbsp;
+          <a href="">Intraday maargings</a>&nbsp;&nbsp;&nbsp;
+          <a href="">Kite user manual</a>
+        </div>
+        <div className=" p-3 col-5  ">
+          <h1 className="fs-3">Featured</h1>
+          <ol>
+            <li>
+              {" "}
+              <a style={{lineHeight:"2em"}} href=""> Current Takeovers and Delisting- January 2024</a>
+            </li>
+            <li>
+              {" "}
+              <a style={{lineHeight:"2em"}}  href=""> Latest Intraday leeverages-MIS &CO</a>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+export default Hero;
